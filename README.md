@@ -1,3 +1,5 @@
+# Full Stack Web Development Lab 9
+
 # Lootify Store
 
 Lootify is a static game-credit storefront with an ASP.NET Core API. Products, categories, cart items, and orders are held in memory and reset whenever the API restarts.
